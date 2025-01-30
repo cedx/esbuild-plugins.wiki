@@ -11,3 +11,6 @@ For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
 TODO
+
+## See also
+- [API reference](https://cedx.github.io/esbuild-plugins)
