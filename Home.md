@@ -10,7 +10,7 @@ npm install @cedx/esbuild-plugins
 For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
-TODO
+Sorry, there is nothing to see here for the moment.
 
 ## See also
 - [API reference](https://cedx.github.io/esbuild-plugins)
